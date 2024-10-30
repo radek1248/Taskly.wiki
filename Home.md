@@ -23,3 +23,6 @@
 ### Uprawnienia użytkowników:
 #### User:
 - może edytować listę ale dla każdego elementu musi wybrać opcję: czy ma się wyświetlać publicznie (czyli widoczne również dla admina)(przy wyborze tej opcji wyświetla się kto edytował lub dodał to przypomnienie), lub czy wyświetla się tylko u niego
+
+#### Admin:
+
