@@ -15,7 +15,7 @@
 - **Historia zmian**: Wersjonowanie briefów, aby można było przeglądać, kto wprowadzał zmiany i kiedy. *
 - **Podgląd dla klienta**: Możliwość udostępnienia streszczenia briefu do wglądu zewnętrznym osobom (np. klientom). *
 
-## 4. Zaawansowane Statystyki i Raporty
+## 4. Zaawansowane Statystyki i Raporty (dodatkowe jak starczy czasu)
 - **Śledzenie zaangażowania**: Analizy w czasie rzeczywistym, z automatycznym wykrywaniem „viralowych” postów. *
 - **Raporty porównawcze**: Analiza wyników kampanii w oparciu o ustalone KPI, porównanie z poprzednimi postami, co pozwala ocenić postęp i trend. *
 - **Eksport raportów**: Możliwość generowania raportów w PDF lub CSV do prezentacji dla klientów lub dla celów analitycznych. *
@@ -44,9 +44,9 @@
 - **Moduł komentarzy**: Użytkownicy mogą dodawać swoje spostrzeżenia, sugestie, co pozwala na bardziej interaktywną współpracę. *
 - **Ankiety**: Krótkie ankiety dla zespołu lub klientów, aby ocenić poziom zadowolenia z wyników kampanii. *
 
-## 10. Personalizacja Dashboardu
+## 10. Personalizacja Dashboardu 
 - **Moduł widżetów**: Użytkownik może dodawać, usuwać lub przenosić różne widżety (np. statystyki, listę zadań, timeline), aby dashboard lepiej odpowiadał jego potrzebom. *
-- **Kolorystyka i motywy**: Możliwość personalizacji kolorystyki i stylu dashboardu. *
+- **Kolorystyka i motywy**: Możliwość personalizacji kolorystyki i stylu dashboardu.
 
 ## Role Użytkowników i Ich Uprawnienia
 
@@ -57,7 +57,7 @@ Ma pełny dostęp do wszystkich funkcji, wgląd w ustawienia aplikacji, zarządz
 - Dashboard: Może dostosowywać i zarządzać widgetami na Dashboardzie, dodawać nowe sekcje oraz przypisywać je do odpowiednich użytkowników.
 - Timeline/Kalendarz: Może dodawać, edytować i usuwać wydarzenia, zatwierdzać propozycje wydarzeń od innych użytkowników oraz oznaczać wydarzenia jako „publiczne” lub „prywatne”.
 - Lista To-Do: Admin może tworzyć zadania, które będą widoczne dla całego zespołu lub tylko dla niego; ma też możliwość edycji i oznaczania przypomnień jako „publiczne”.
-- Briefy reklamowe: Tworzy i modyfikuje briefy, które będą widoczne dla sztabu managerskiego i użytkowników. Może również oznaczać status briefu jako „zatwierdzony” lub „w trakcie realizacji”. *
+- Briefy reklamowe: Tworzy i modyfikuje briefy, które będą widoczne dla sztabu managerskiego i użytkowników. Może również oznaczać status briefu jako „zatwierdzony” lub „w trakcie realizacji”. 
 - Statystyki i raporty: Może generować raporty kampanii, przeglądać wyniki wszystkich użytkowników, a także udostępniać je klientom. *
 - Komunikator: Może prowadzić rozmowy z wszystkimi użytkownikami i ma wgląd w wiadomości wysyłane przez sztab managerski i użytkowników do klientów. *
 
@@ -100,7 +100,7 @@ Wyświetla harmonogram wydarzeń oraz przypomnienia i zadania z listy To-Do.
 Każdy użytkownik widzi kalendarz dostosowany do swoich uprawnień:
 - Admin: Widzi wszystkie wydarzenia, może przeglądać, dodawać, edytować oraz oznaczać wydarzenia jako publiczne lub prywatne.
 - Sztab Managerski: Widzi wszystkie wydarzenia dotyczące swoich użytkowników, może dodawać komentarze i proponować nowe wydarzenia.
-- User: Widzi wydarzenia, w których uczestniczy, może dodać prywatne przypomnienia. *
+- User: Widzi wydarzenia, w których uczestniczy, może dodać prywatne przypomnienia.
 - Klient: Widzi kalendarz wydarzeń związanych z kampanią bez możliwości edytowania. *
 
 #### Lista To-Do
@@ -108,27 +108,27 @@ Zorganizowana lista zadań, która może być filtrowana po tagach, priorytetach
 Dostępne funkcje:
 - Admin: Może dodawać i edytować zadania, ustawiać je jako publiczne lub prywatne.
 - Sztab Managerski: Może dodawać przypomnienia dla swoich użytkowników.
-- User: Może edytować zadania wyłącznie na swoim koncie. *
+- User: Może edytować zadanie i dodawać zadania, które będą wyświetlać się tylko u niego.
 - Klient: Widzi zadania przypisane do projektu. *
 
 #### Moduł Briefów Reklamowych
 Wyświetla streszczenie i szczegóły kampanii.
 Funkcje:
-- Admin i Sztab Managerski: Pełna edycja briefu. *
-- User: Widzi jedynie finalną wersję z opcją dodawania komentarzy. *
-- Klient: Wgląd do wersji końcowej i historia zmian.
+- Admin i Sztab Managerski: Pełna edycja briefu. 
+- User: Widzi jedynie finalną wersję z opcją dodawania komentarzy. 
+- Klient: Wgląd do wersji końcowej i historia zmian. *
 
-#### Statystyki i Raporty
+#### Statystyki i Raporty *
 Widżet wyświetla dane dotyczące zaangażowania, zasięgu oraz popularności postów.
 Uprawnienia:
 - Admin i Sztab Managerski: Generowanie pełnych raportów. *
 - User: Podgląd wyników własnych kampanii. *
 - Klient: Dostęp do statystyk swoich kampanii. *
 
-#### Komunikator
+#### Komunikator *
 Służy do szybkiej komunikacji między użytkownikami, z opcją oznaczania wiadomości jako ważne.
 Uprawnienia:
-- Admin: Może kontaktować się z wszystkimi użytkownikami.
-- Sztab Managerski: Może prowadzić rozmowy z użytkownikami oraz klientami.
-- User: Komunikacja z zespołem managerskim i Adminem.
+- Admin: Może kontaktować się z wszystkimi użytkownikami. *
+- Sztab Managerski: Może prowadzić rozmowy z użytkownikami oraz klientami. *
+- User: Komunikacja z zespołem managerskim i Adminem. *
 - Klient: Może kontaktować się z Adminem i sztabem managerskim w sprawach związanych z kampanią. *
